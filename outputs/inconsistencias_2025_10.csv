@@ -1,0 +1,16 @@
+﻿Data,Vendedor,Produto,Quantidade,Valor Unitário,Filial,Motivo
+2025-09-28,Ana,Plano Básico,3,89.9,Campinas,data inválida ou fora do mês
+2025-10-02,Diego,Plano Premium,-1,249.9,Campinas,quantidade menor ou igual a zero
+2025-10-04,Diego,Instalação,-1,120.0,Campinas,quantidade menor ou igual a zero
+2025-09-28,Eva,Plano Básico,1,89.9,Ribeirão Preto,data inválida ou fora do mês
+2025-10-13,Diego,Plano Plus,-1,149.9,Ribeirão Preto,quantidade menor ou igual a zero
+2025-10-18,Carla,Plano Plus,-1,149.9,Ribeirão Preto,quantidade menor ou igual a zero
+2025-09-28,Bruno,Plano Plus,1,149.9,Santos,data inválida ou fora do mês
+2025-10-12,Eva,Plano Plus,-1,149.9,Santos,quantidade menor ou igual a zero
+2025-10-26,Diego,Plano Básico,-1,89.9,Santos,quantidade menor ou igual a zero
+2025-09-28,Eva,Plano Plus,2,149.9,Sorocaba,data inválida ou fora do mês
+2025-10-15,Bruno,Plano Básico,-1,89.9,Sorocaba,quantidade menor ou igual a zero
+2025-10-18,Eva,Plano Plus,-1,149.9,Sorocaba,quantidade menor ou igual a zero
+2025-09-28,Bruno,Instalação,2,120.0,São José dos Campos,data inválida ou fora do mês
+2025-10-14,Bruno,Plano Plus,-1,149.9,São José dos Campos,quantidade menor ou igual a zero
+2025-10-24,Diego,Plano Básico,-1,89.9,São José dos Campos,quantidade menor ou igual a zero
