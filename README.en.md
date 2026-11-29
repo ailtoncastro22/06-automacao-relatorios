@@ -7,7 +7,7 @@ Every month, 5 branches send their sales spreadsheets in Excel. Someone used to 
 ![Report preview](outputs/relatorio_previa.png)
 
 ## 🖥️ Interactive demo
-**[Open the demo →](https://ailtoncastro22.github.io/demos/relatorio_vendas.html)** (interface in Portuguese): the consolidated monthly dashboard and an area where you drop your own spreadsheet and see the validation rules applied on the spot.
+**[Open the demo →](https://ailtoncastro22.github.io/demos/relatorio_vendas.html?lang=en)** (in English, with a PT/EN switch): the consolidated monthly dashboard and an area where you drop your own spreadsheet and see the validation rules applied on the spot.
 
 To build it locally: `python src/dashboard.py` creates [`outputs/dashboard.html`](outputs/dashboard.html), a self-contained HTML file that opens straight in the browser.
 
@@ -61,4 +61,4 @@ schtasks /create /tn "RelatorioVendas" /sc monthly /d 1 /st 08:00 /tr "python C:
 ## 🛠️ Technologies
 Python · pandas · openpyxl · ReportLab · Matplotlib · smtplib · argparse · logging
 
-> The report, spreadsheets and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
