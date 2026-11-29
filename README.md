@@ -4,6 +4,11 @@ Todo mês, 5 filiais enviam planilhas de vendas em Excel. Antes, alguém passava
 
 ![Prévia do relatório](outputs/relatorio_previa.png)
 
+## 🖥️ Demo interativa
+**[Abrir a demo →](https://ailtoncastro22.github.io/demos/relatorio_vendas.html)**: painel do mês consolidado e uma área para soltar a sua planilha e ver as regras de validação aplicadas na hora.
+
+Para gerar localmente: `python src/dashboard.py` cria [`outputs/dashboard.html`](outputs/dashboard.html), um HTML autocontido que abre direto no navegador.
+
 ## 🔄 Fluxo
 ```mermaid
 flowchart LR
