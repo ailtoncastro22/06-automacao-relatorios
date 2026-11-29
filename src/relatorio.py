@@ -15,6 +15,7 @@ import argparse
 import logging
 import os
 import smtplib
+import ssl
 from email.message import EmailMessage
 from pathlib import Path
 
@@ -185,8 +186,10 @@ def enviar_email(anexos: list[Path], ano: int, mes: int) -> None:
     msg.set_content(f"Olá,\n\nSegue o relatório de vendas de {MESES[mes]}/{ano}, gerado automaticamente.\n")
     for a in anexos:
         msg.add_attachment(a.read_bytes(), maintype="application", subtype="octet-stream", filename=a.name)
-    with smtplib.SMTP(os.environ["SMTP_HOST"], int(os.getenv("SMTP_PORT", 587))) as s:
-        s.starttls()
+    with smtplib.SMTP(os.environ["SMTP_HOST"], int(os.getenv("SMTP_PORT", 587)), timeout=30) as s:
+        # Sem context=, o smtplib NÃO valida o certificado do servidor (CERT_NONE): a senha ficaria
+        # exposta a quem estiver na mesma rede. create_default_context() valida cadeia e hostname.
+        s.starttls(context=ssl.create_default_context())
         s.login(os.environ["SMTP_USER"], os.environ["SMTP_PASS"])
         s.send_message(msg)
     log.info("E-mail enviado para %s", os.environ["EMAIL_PARA"])
