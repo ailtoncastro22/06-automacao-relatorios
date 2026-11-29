@@ -1,5 +1,7 @@
 # ⚙️ Automação de Relatórios Mensais
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Todo mês, 5 filiais enviam planilhas de vendas em Excel. Antes, alguém passava **horas** copiando, conferindo e montando o relatório. Este script faz tudo em **segundos**: consolida, valida, gera um Excel formatado, um **PDF executivo** e envia por e-mail.
 
 ![Prévia do relatório](outputs/relatorio_previa.png)
